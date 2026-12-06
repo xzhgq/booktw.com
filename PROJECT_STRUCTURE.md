@@ -1,26 +1,31 @@
-# 參考專案結構
+# 公開回饋倉庫結構
 
-以下列出本倉庫參考實作的主要分層。目錄以常見的 React + TypeScript 前端專案方式組織，方便閱讀元件、資料模型與資料存取之間的關係。
+本倉庫刻意維持為文件與回饋入口，不提供可執行的軟體專案結構。
 
 ```text
-reference-src/
-├── components/
-│   ├── Editor.tsx
-│   └── ChapterList.tsx
-├── pages/
-│   └── Home.tsx
-├── models/
-│   ├── Book.ts
-│   └── Chapter.ts
-└── services/
-    └── BookManager.ts
+booktw.com/
+├── .github/
+│   └── ISSUE_TEMPLATE/       # 問題回報與功能建議範本
+├── reference-src/
+│   ├── README.md             # 概念文件用途與限制
+│   └── WORKFLOW.md           # 抽象操作流程說明
+├── CONTRIBUTING.md           # 回饋與貢獻指南
+├── NOTICE.md                 # 倉庫使用與權利說明
+├── PROJECT_STRUCTURE.md      # 本文件
+└── README.md                 # 專案介紹與回饋入口
 ```
 
-## 分層責任
+## 不提供的專案組成
 
-- `models/`：定義作品與章節的資料型別。
-- `services/`：封裝本機資料庫及作品、章節的讀寫流程。
-- `components/`：呈現章節清單與正文編輯介面。
-- `pages/`：組合資料服務與 UI，負責頁面層級的載入及狀態。
+以下項目不會放在本倉庫：
 
-這份結構屬於技術參考實作，並非線上服務正式原始碼的目錄清單。
+- `package.json`、套件鎖定檔與依賴清單。
+- `index.html`、完整應用程式入口與啟動程式。
+- Vite 或其他建置工具設定。
+- 可直接執行的元件、資料模型、資料庫服務與完整應用邏輯。
+- 編譯、測試、打包及部署設定。
+- 正式服務的環境變數、金鑰、端點或內部設定。
+
+## 文件定位
+
+`reference-src/` 是歷程與概念討論用的文件目錄，不是原始碼目錄。文件只描述功能責任與抽象步驟，不提供能直接組裝成應用程式的程式碼。
