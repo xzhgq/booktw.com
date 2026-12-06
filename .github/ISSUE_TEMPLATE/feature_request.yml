@@ -1,0 +1,27 @@
+name: 功能建議
+description: 分享你希望雲朵手稿改善或新增的功能
+title: "[建議] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: "請描述使用情境即可，不需要附上作品正文或私人資料。"
+  - type: textarea
+    id: problem
+    attributes:
+      label: 你遇到什麼不方便？
+      description: 說明目前的使用情境與困難。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 你希望如何改善？
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 其他想法
+    validations:
+      required: false

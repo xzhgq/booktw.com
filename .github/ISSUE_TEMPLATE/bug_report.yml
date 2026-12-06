@@ -1,0 +1,41 @@
+name: 問題回報
+description: 回報雲朵手稿使用過程中遇到的問題
+title: "[問題] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "請勿貼上小說正文、個資、密碼或任何存取憑證。"
+  - type: textarea
+    id: steps
+    attributes:
+      label: 如何重現問題？
+      description: 請依序列出操作步驟。
+      placeholder: "1. 開啟……\n2. 點選……\n3. 出現……"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 預期結果
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: 實際結果
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 裝置與瀏覽器
+      placeholder: "例如：Android / Firefox"
+    validations:
+      required: false
+  - type: textarea
+    id: extra
+    attributes:
+      label: 其他補充（請先遮蔽個人資訊）
+    validations:
+      required: false
