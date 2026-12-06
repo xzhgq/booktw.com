@@ -1,23 +1,26 @@
-# 示意目錄結構
+# 參考專案結構
 
-以下目錄只用來示範一種容易閱讀的專案分層方式，**不是雲朵手稿實際原始碼結構**。
+以下列出本倉庫參考實作的主要分層。目錄以常見的 React + TypeScript 前端專案方式組織，方便閱讀元件、資料模型與資料存取之間的關係。
 
 ```text
-mock-src/
+reference-src/
 ├── components/
-│   ├── Editor.example.tsx
-│   ├── ChapterList.example.tsx
-│   └── Toolbar.example.tsx
+│   ├── Editor.tsx
+│   └── ChapterList.tsx
 ├── pages/
-│   ├── Home.example.tsx
-│   ├── Writing.example.tsx
-│   └── Library.example.tsx
+│   └── Home.tsx
 ├── models/
-│   ├── Book.example.ts
-│   └── Chapter.example.ts
+│   ├── Book.ts
+│   └── Chapter.ts
 └── services/
-    ├── BookManager.example.ts
-    └── Workspace.example.ts
+    └── BookManager.ts
 ```
 
-這些檔案只含概念註記與虛構介面，不提供實際資料存取、編輯器或同步功能。
+## 分層責任
+
+- `models/`：定義作品與章節的資料型別。
+- `services/`：封裝本機資料庫及作品、章節的讀寫流程。
+- `components/`：呈現章節清單與正文編輯介面。
+- `pages/`：組合資料服務與 UI，負責頁面層級的載入及狀態。
+
+這份結構屬於技術參考實作，並非線上服務正式原始碼的目錄清單。
