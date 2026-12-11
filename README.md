@@ -4,7 +4,7 @@
 
 雲朵手稿是一個以長篇創作為核心的個人寫作空間。你可以建立作品、安排章節、專心編輯正文，並在自己的裝置上整理與備份故事。
 
-<p align="center"><a href="https://error h.pages.dev/"><strong>☁️ 開啟雲朵手稿</strong></a></p>
+<p align="center"><a href="https://line.me/ti/g2/lxFIIbXoY1-7DMf4sk4ZJwtQoEoRQGbwMNMGzw?utm_source=invitation&utm_medium=link_copy&utm_campaign=default"><strong>☁️ 開啟雲朵手稿 Line社群</strong></a></p>
 
 ## 專案簡介
 
