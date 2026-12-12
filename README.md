@@ -6,7 +6,7 @@
 
 在這裡，你可以靜靜地建立作品、安排章節、專心寫下正文，讓故事在自己的裝置上，慢慢長成它該有的樣子。
 
-<p align="center"><a href="https://line.me/ti/g2/lxFIIbXoY1-7DMf4sk4ZJwtQoEoRQGbwMNMGzw?utm_source=invitation&utm_medium=link_copy&utm_campaign=default"><strong>☁️ 開啟雲朵手稿 Line 社群</strong></a></p>
+<p align="center"><a href="https://errorh.pages.dev/"><strong>☁️ 開啟雲朵手稿網站</strong></a></p>
 
 ## 專案簡介
 
